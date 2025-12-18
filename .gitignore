@@ -1,0 +1,155 @@
+
+# ----------------------------------------------------------------------------------
+# Core .NET / C# build outputs
+# ----------------------------------------------------------------------------------
+bin/
+obj/
+[Bb]uild/
+[Ll]ogs/
+TestResults/
+*.user
+*.suo
+*.cache
+*.bak
+*.swp
+*.orig
+*.tmp
+*.temp
+
+# Dotnet-specific intermediate files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.dbmdl
+*.jfm
+
+# ----------------------------------------------------------------------------------
+# NuGet
+# ----------------------------------------------------------------------------------
+*.nupkg
+*.snupkg
+# Package cache (optional; usually outside repo, but include if you vendor packages)
+packages/
+# NuGet v3 cache (user profile - not in repo, but safe to ignore)
+.nuget/
+
+# ----------------------------------------------------------------------------------
+# Visual Studio / VS Code / Rider
+# ----------------------------------------------------------------------------------
+# Visual Studio
+.vs/
+# Rider
+.idea/
+#.idea/* (Rider stores solution metadata here)
+# VS Code
+.vscode/
+# Local launch settings overrides (optional, keep if team uses)
+# .vs/slnx.sqlite
+
+# ----------------------------------------------------------------------------------
+# ASP.NET Core configuration
+# ----------------------------------------------------------------------------------
+# Keep appsettings.json & appsettings.Development.json committed for non-secret config
+# Ignore local-only overrides (optional—use if your team uses local config files)
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Environment files (common in APIs)
+.env
+.env.*
+# If you use dotenv per environment naming:
+*.env
+
+# ----------------------------------------------------------------------------------
+# Entity Framework / Migrations / SQLite
+# ----------------------------------------------------------------------------------
+# EF Core generated files Cache
+# (EF migration files SHOULD be committed; don’t ignore Migrations/ by default)
+# Migrations/  <-- do NOT ignore unless you regenerate every build (not common)
+
+# Local dev databases (optional)
+*.sqlite
+*.sqlite3
+*.db
+
+# ----------------------------------------------------------------------------------
+# Logs & diagnostics
+# ----------------------------------------------------------------------------------
+*.log
+logs/
+Logs/
+serilog-*.json
+
+# ----------------------------------------------------------------------------------
+# Coverage & test tooling
+# ----------------------------------------------------------------------------------
+coverage/
+coverage.info
+coverage.xml
+lcov.info
+.coverage
+*.coverage
+*.coveragexml
+
+# ----------------------------------------------------------------------------------
+# Swagger/OpenAPI generated files (optional)
+# Keep your hand-written swagger / minimal files; ignore generated artifacts
+swagger.json
+openapi.json
+
+# ----------------------------------------------------------------------------------
+# Build tools / CI
+# ----------------------------------------------------------------------------------
+# NPM/Yarn if you have SPA or Swagger UI assets
+node_modules/
+dist/
+build/
+
+# ----------------------------------------------------------------------------------
+# OS-specific
+# ----------------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# Linux
+*~
+
+# ----------------------------------------------------------------------------------
+# Docker
+# ----------------------------------------------------------------------------------
+# If you generate files during compose
+docker-compose.override.yml
+# Ignore local-only env used by docker runs
+.docker/
+Dockerfile.local
+
+# ----------------------------------------------------------------------------------
+# JetBrains / Resharper / StyleCop
+# ----------------------------------------------------------------------------------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ----------------------------------------------------------------------------------
+# Azure & Cloud (optional sections)
+# ----------------------------------------------------------------------------------
+# Azure Functions local settings (should not be committed)
+local.settings.json
+# Azure pipelines artifacts
+.azure/
+# Bicep/ARM temp files (if you generate)
+*.bicep.log
+
+# ----------------------------------------------------------------------------------
+# Security & certificates (optional—only if generated locally)
+# ----------------------------------------------------------------------------------
+*.pfx
+*.p12
+*.cer
+*.*.key
