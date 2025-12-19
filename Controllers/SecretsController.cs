@@ -25,6 +25,15 @@ public class SecretsController : ControllerBase
         _logger = logger;
     }
 
+    /// <summary>
+    /// Retrieves a list of all secret names from the specified environment in Azure Key Vault.
+    /// </summary>
+    /// <remarks>This method retrieves the names of all secrets stored in the Azure Key Vault for the
+    /// specified environment. It also logs the action for auditing purposes and handles errors such as missing
+    /// environments or unexpected exceptions.</remarks>
+    /// <param name="env">The environment from which to retrieve secrets. Defaults to "prod" if not specified.</param>
+    /// <returns>An <see cref="IActionResult"/> containing a list of secret names if successful, a 404 response if the specified
+    /// environment is not found, or a 500 response in case of an error.</returns>
     [HttpGet]
     public async Task<IActionResult> GetAllSecrets([FromQuery] string env = "prod")
     {
